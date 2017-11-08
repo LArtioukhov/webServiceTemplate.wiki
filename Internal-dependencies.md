@@ -1,5 +1,4 @@
-**Application name**
-Application name is present in next places
+**Application name** is present in next places
 
 file **build.sbt**
 
